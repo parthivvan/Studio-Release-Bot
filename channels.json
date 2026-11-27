@@ -1,0 +1,13 @@
+{
+  "site_title": "Studio Releases",
+  "include_shorts": false,
+  "channels": [
+    {
+      "name": "My Studio Channel",
+      "channel_id": "",
+      "include_shorts": false,
+      "discord_webhook_env": "DISCORD_WEBHOOK_URL",
+      "telegram_chat_id": ""
+    }
+  ]
+}

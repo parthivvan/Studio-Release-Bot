@@ -1,0 +1,10 @@
+services:
+  release-bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./channels.json:/app/channels.json:ro
+      - ./state.json:/app/state.json
+      - ./docs:/app/docs
